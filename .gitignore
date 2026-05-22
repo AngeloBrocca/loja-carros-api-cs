@@ -1,0 +1,28 @@
+# Build
+bin/
+obj/
+
+# VSCode
+.vscode/
+
+# User-specific
+*.user
+*.suo
+
+# Logs
+*.log
+
+# SQLite
+*.db
+*.db-shm
+*.db-wal
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Rider
+.idea/
+
+# ASP.NET
+appsettings.Development.json
